@@ -10,11 +10,10 @@ public partial class CollectionViewPage : ContentPage
     public CollectionViewPage()
     {
         BenchmarkService.Instance.RecordBeforeInitializeComponent(nameof(CollectionViewPage));
-        InitializeComponent();
-        BenchmarkService.Instance.RecordAfterInitializeComponent(nameof(CollectionViewPage));
-
         _viewModel = new CollectionViewModel();
         BindingContext = _viewModel;
+        InitializeComponent();
+        BenchmarkService.Instance.RecordAfterInitializeComponent(nameof(CollectionViewPage));
 
         Loaded += OnLoaded;
     }

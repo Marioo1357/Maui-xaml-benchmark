@@ -1,6 +1,7 @@
 using System.Collections.ObjectModel;
 using System.ComponentModel;
 using System.Runtime.CompilerServices;
+using Microsoft.Maui.Graphics;
 using MauiXamlBenchmark.Models;
 
 namespace MauiXamlBenchmark.ViewModels;
@@ -34,10 +35,12 @@ public sealed class CollectionViewModel : INotifyPropertyChanged
 
     private static ObservableCollection<DataItem> GenerateItems()
     {
-        string[] colors =
+        Color[] colors =
         [
-            "#512BD4", "#FF6B6B", "#4ECDC4", "#45B7D1", "#96CEB4",
-            "#FFEAA7", "#DDA0DD", "#98D8C8", "#F7DC6F", "#BB8FCE"
+            Color.FromArgb("#512BD4"), Color.FromArgb("#FF6B6B"), Color.FromArgb("#4ECDC4"),
+            Color.FromArgb("#45B7D1"), Color.FromArgb("#96CEB4"), Color.FromArgb("#FFEAA7"),
+            Color.FromArgb("#DDA0DD"), Color.FromArgb("#98D8C8"), Color.FromArgb("#F7DC6F"),
+            Color.FromArgb("#BB8FCE"),
         ];
 
         var items = new ObservableCollection<DataItem>();

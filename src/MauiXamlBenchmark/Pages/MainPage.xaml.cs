@@ -48,6 +48,6 @@ public partial class MainPage : ContentPage
     private async void OnClearResultsClicked(object sender, EventArgs e)
     {
         BenchmarkService.Instance.ClearResults();
-        await DisplayAlertAsync("Cleared", "All benchmark results have been cleared.", "OK");
+        await DisplayAlert("Cleared", "All benchmark results have been cleared.", "OK");
     }
 }

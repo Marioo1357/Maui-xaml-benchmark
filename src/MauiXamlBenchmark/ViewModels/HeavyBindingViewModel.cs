@@ -4,7 +4,7 @@ using System.Runtime.CompilerServices;
 namespace MauiXamlBenchmark.ViewModels;
 
 /// <summary>
-/// ViewModel with 50+ properties exercising compiled bindings on HeavyBindingPage.
+/// ViewModel with 55+ properties exercising compiled bindings on HeavyBindingPage.
 /// </summary>
 public sealed class HeavyBindingViewModel : INotifyPropertyChanged
 {

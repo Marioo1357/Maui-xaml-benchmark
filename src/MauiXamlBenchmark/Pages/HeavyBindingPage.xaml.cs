@@ -10,11 +10,10 @@ public partial class HeavyBindingPage : ContentPage
     public HeavyBindingPage()
     {
         BenchmarkService.Instance.RecordBeforeInitializeComponent(nameof(HeavyBindingPage));
-        InitializeComponent();
-        BenchmarkService.Instance.RecordAfterInitializeComponent(nameof(HeavyBindingPage));
-
         _viewModel = new HeavyBindingViewModel();
         BindingContext = _viewModel;
+        InitializeComponent();
+        BenchmarkService.Instance.RecordAfterInitializeComponent(nameof(HeavyBindingPage));
 
         Loaded += OnLoaded;
     }
