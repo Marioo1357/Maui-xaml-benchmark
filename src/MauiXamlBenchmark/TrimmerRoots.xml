@@ -1,0 +1,4 @@
+<Assemblies>
+  <!-- Preserve the benchmark assembly to prevent NativeAOT from trimming types needed at runtime -->
+  <Assembly Name="MauiXamlBenchmark" AllowAnonymouslyHostedDynamicMethods="true" />
+</Assemblies>

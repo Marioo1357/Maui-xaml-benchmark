@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="MauiXamlBenchmark.Pages.ResultsPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Benchmark Results">
+
+    <Grid RowDefinitions="Auto,*">
+
+        <VerticalStackLayout Grid.Row="0" Padding="16,8" Spacing="4">
+            <Label
+                FontAttributes="Bold"
+                FontSize="18"
+                Text="Benchmark Results"
+                TextColor="{StaticResource Primary}" />
+            <Label
+                x:Name="ModeLabel"
+                FontSize="13"
+                TextColor="{StaticResource Secondary}" />
+            <Label
+                x:Name="CountLabel"
+                FontSize="12"
+                TextColor="{StaticResource Gray500}" />
+            <BoxView HeightRequest="1" Color="{StaticResource Gray200}" Margin="0,4,0,0" />
+        </VerticalStackLayout>
+
+        <ScrollView Grid.Row="1">
+            <VerticalStackLayout x:Name="ResultsContainer" Padding="16,0,16,16" Spacing="12" />
+        </ScrollView>
+
+    </Grid>
+
+</ContentPage>
