@@ -1,0 +1,4 @@
+<linker>
+  <!-- Preserve the entire benchmark assembly so NativeAOT/trimmer keeps all types -->
+  <assembly fullname="MauiXamlBenchmark" preserve="All" />
+</linker>

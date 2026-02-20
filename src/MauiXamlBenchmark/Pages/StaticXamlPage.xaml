@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="MauiXamlBenchmark.Pages.StaticXamlPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Static XAML (200 elements)">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="16,8" Spacing="6">
+
+            <Label
+                FontAttributes="Bold"
+                FontSize="18"
+                Text="Static XAML Page"
+                TextColor="{StaticResource Primary}" />
+            <Label
+                FontSize="12"
+                Text="200 static elements — no bindings"
+                TextColor="{StaticResource Gray500}" />
+            <BoxView HeightRequest="1" Color="{StaticResource Gray200}" />
+
+            <!-- Group 1 -->
+            <Label Text="Label 1: Static text row 1" FontSize="14" />
+            <Entry Placeholder="Entry 2: type here" />
+            <BoxView HeightRequest="20" Color="#512BD4" CornerRadius="4" />
+            <Button Text="Button 4" />
+            <ProgressBar Progress="0.1" />
+            <Slider Minimum="0" Maximum="100" Value="5" />
+            <Switch IsToggled="false" />
+            <CheckBox IsChecked="false" />
+            <DatePicker />
+            <TimePicker />
+            <!-- Group 2 -->
+            <Label Text="Label 11: Static text row 11" FontSize="14" />
+            <Entry Placeholder="Entry 12: type here" />
+            <BoxView HeightRequest="20" Color="#FF6B6B" CornerRadius="4" />
+            <Button Text="Button 14" />
+            <ProgressBar Progress="0.2" />
+            <Slider Minimum="0" Maximum="100" Value="10" />
+            <Switch IsToggled="true" />
+            <CheckBox IsChecked="false" />
+            <DatePicker />
+            <TimePicker />
+            <!-- Group 3 -->
+            <Label Text="Label 21: Static text row 21" FontSize="14" />
+            <Entry Placeholder="Entry 22: type here" />
+            <BoxView HeightRequest="20" Color="#4ECDC4" CornerRadius="4" />
+            <Button Text="Button 24" />
+            <ProgressBar Progress="0.3" />
+            <Slider Minimum="0" Maximum="100" Value="15" />
+            <Switch IsToggled="false" />
+            <CheckBox IsChecked="true" />
+            <DatePicker />
+            <TimePicker />
+            <!-- Group 4 -->
+            <Label Text="Label 31: Static text row 31" FontSize="14" />
+            <Entry Placeholder="Entry 32: type here" />
+            <BoxView HeightRequest="20" Color="#45B7D1" CornerRadius="4" />
+            <Button Text="Button 34" />
+            <ProgressBar Progress="0.4" />
+            <Slider Minimum="0" Maximum="100" Value="20" />
+            <Switch IsToggled="true" />
+            <CheckBox IsChecked="false" />
+            <DatePicker />
+            <TimePicker />
+            <!-- Group 5 -->
+            <Label Text="Label 41: Static text row 41" FontSize="14" />
+            <Entry Placeholder="Entry 42: type here" />
+            <BoxView HeightRequest="20" Color="#96CEB4" CornerRadius="4" />
+            <Button Text="Button 44" />
+            <ProgressBar Progress="0.5" />
+            <Slider Minimum="0" Maximum="100" Value="25" />
+            <Switch IsToggled="false" />
+            <CheckBox IsChecked="false" />
+            <DatePicker />
+            <TimePicker />
+            <!-- Group 6 -->
+            <Label Text="Label 51: Static text row 51" FontSize="14" />
+            <Entry Placeholder="Entry 52: type here" />
+            <BoxView HeightRequest="20" Color="#FFEAA7" CornerRadius="4" />
+            <Button Text="Button 54" />
+            <ProgressBar Progress="0.6" />
+            <Slider Minimum="0" Maximum="100" Value="30" />
+            <Switch IsToggled="true" />
+            <CheckBox IsChecked="true" />
+            <DatePicker />
+            <TimePicker />
+            <!-- Group 7 -->
+            <Label Text="Label 61: Static text row 61" FontSize="14" />
+            <Entry Placeholder="Entry 62: type here" />
+            <BoxView HeightRequest="20" Color="#DDA0DD" CornerRadius="4" />
+            <Button Text="Button 64" />
+            <ProgressBar Progress="0.7" />
+            <Slider Minimum="0" Maximum="100" Value="35" />
+            <Switch IsToggled="false" />
+            <CheckBox IsChecked="false" />
+            <DatePicker />
+            <TimePicker />
+            <!-- Group 8 -->
+            <Label Text="Label 71: Static text row 71" FontSize="14" />
+            <Entry Placeholder="Entry 72: type here" />
+            <BoxView HeightRequest="20" Color="#98D8C8" CornerRadius="4" />
+            <Button Text="Button 74" />
+            <ProgressBar Progress="0.8" />
+            <Slider Minimum="0" Maximum="100" Value="40" />
+            <Switch IsToggled="true" />
+            <CheckBox IsChecked="false" />
+            <DatePicker />
+            <TimePicker />
+            <!-- Group 9 -->
+            <Label Text="Label 81: Static text row 81" FontSize="14" />
+            <Entry Placeholder="Entry 82: type here" />
+            <BoxView HeightRequest="20" Color="#F7DC6F" CornerRadius="4" />
+            <Button Text="Button 84" />
+            <ProgressBar Progress="0.9" />
+            <Slider Minimum="0" Maximum="100" Value="45" />
+            <Switch IsToggled="false" />
+            <CheckBox IsChecked="true" />
+            <DatePicker />
+            <TimePicker />
+            <!-- Group 10 -->
+            <Label Text="Label 91: Static text row 91" FontSize="14" />
+            <Entry Placeholder="Entry 92: type here" />
+            <BoxView HeightRequest="20" Color="#BB8FCE" CornerRadius="4" />
+            <Button Text="Button 94" />
+            <ProgressBar Progress="1.0" />
+            <Slider Minimum="0" Maximum="100" Value="50" />
+            <Switch IsToggled="true" />
+            <CheckBox IsChecked="false" />
+            <DatePicker />
+            <TimePicker />
+            <!-- Group 11 -->
+            <Label Text="Label 101: Static text row 101" FontSize="14" />
+            <Entry Placeholder="Entry 102: type here" />
+            <BoxView HeightRequest="20" Color="#512BD4" CornerRadius="4" />
+            <Button Text="Button 104" />
+            <ProgressBar Progress="0.1" />
+            <Slider Minimum="0" Maximum="100" Value="55" />
+            <Switch IsToggled="false" />
+            <CheckBox IsChecked="false" />
+            <DatePicker />
+            <TimePicker />
+            <!-- Group 12 -->
+            <Label Text="Label 111: Static text row 111" FontSize="14" />
+            <Entry Placeholder="Entry 112: type here" />
+            <BoxView HeightRequest="20" Color="#FF6B6B" CornerRadius="4" />
+            <Button Text="Button 114" />
+            <ProgressBar Progress="0.2" />
+            <Slider Minimum="0" Maximum="100" Value="60" />
+            <Switch IsToggled="true" />
+            <CheckBox IsChecked="true" />
+            <DatePicker />
+            <TimePicker />
+            <!-- Group 13 -->
+            <Label Text="Label 121: Static text row 121" FontSize="14" />
+            <Entry Placeholder="Entry 122: type here" />
+            <BoxView HeightRequest="20" Color="#4ECDC4" CornerRadius="4" />
+            <Button Text="Button 124" />
+            <ProgressBar Progress="0.3" />
+            <Slider Minimum="0" Maximum="100" Value="65" />
+            <Switch IsToggled="false" />
+            <CheckBox IsChecked="false" />
+            <DatePicker />
+            <TimePicker />
+            <!-- Group 14 -->
+            <Label Text="Label 131: Static text row 131" FontSize="14" />
+            <Entry Placeholder="Entry 132: type here" />
+            <BoxView HeightRequest="20" Color="#45B7D1" CornerRadius="4" />
+            <Button Text="Button 134" />
+            <ProgressBar Progress="0.4" />
+            <Slider Minimum="0" Maximum="100" Value="70" />
+            <Switch IsToggled="true" />
+            <CheckBox IsChecked="false" />
+            <DatePicker />
+            <TimePicker />
+            <!-- Group 15 -->
+            <Label Text="Label 141: Static text row 141" FontSize="14" />
+            <Entry Placeholder="Entry 142: type here" />
+            <BoxView HeightRequest="20" Color="#96CEB4" CornerRadius="4" />
+            <Button Text="Button 144" />
+            <ProgressBar Progress="0.5" />
+            <Slider Minimum="0" Maximum="100" Value="75" />
+            <Switch IsToggled="false" />
+            <CheckBox IsChecked="true" />
+            <DatePicker />
+            <TimePicker />
+            <!-- Group 16 -->
+            <Label Text="Label 151: Static text row 151" FontSize="14" />
+            <Entry Placeholder="Entry 152: type here" />
+            <BoxView HeightRequest="20" Color="#FFEAA7" CornerRadius="4" />
+            <Button Text="Button 154" />
+            <ProgressBar Progress="0.6" />
+            <Slider Minimum="0" Maximum="100" Value="80" />
+            <Switch IsToggled="true" />
+            <CheckBox IsChecked="false" />
+            <DatePicker />
+            <TimePicker />
+            <!-- Group 17 -->
+            <Label Text="Label 161: Static text row 161" FontSize="14" />
+            <Entry Placeholder="Entry 162: type here" />
+            <BoxView HeightRequest="20" Color="#DDA0DD" CornerRadius="4" />
+            <Button Text="Button 164" />
+            <ProgressBar Progress="0.7" />
+            <Slider Minimum="0" Maximum="100" Value="85" />
+            <Switch IsToggled="false" />
+            <CheckBox IsChecked="false" />
+            <DatePicker />
+            <TimePicker />
+            <!-- Group 18 -->
+            <Label Text="Label 171: Static text row 171" FontSize="14" />
+            <Entry Placeholder="Entry 172: type here" />
+            <BoxView HeightRequest="20" Color="#98D8C8" CornerRadius="4" />
+            <Button Text="Button 174" />
+            <ProgressBar Progress="0.8" />
+            <Slider Minimum="0" Maximum="100" Value="90" />
+            <Switch IsToggled="true" />
+            <CheckBox IsChecked="true" />
+            <DatePicker />
+            <TimePicker />
+            <!-- Group 19 -->
+            <Label Text="Label 181: Static text row 181" FontSize="14" />
+            <Entry Placeholder="Entry 182: type here" />
+            <BoxView HeightRequest="20" Color="#F7DC6F" CornerRadius="4" />
+            <Button Text="Button 184" />
+            <ProgressBar Progress="0.9" />
+            <Slider Minimum="0" Maximum="100" Value="95" />
+            <Switch IsToggled="false" />
+            <CheckBox IsChecked="false" />
+            <DatePicker />
+            <TimePicker />
+            <!-- Group 20 -->
+            <Label Text="Label 191: Static text row 191" FontSize="14" />
+            <Entry Placeholder="Entry 192: type here" />
+            <BoxView HeightRequest="20" Color="#BB8FCE" CornerRadius="4" />
+            <Button Text="Button 194" />
+            <ProgressBar Progress="1.0" />
+            <Slider Minimum="0" Maximum="100" Value="100" />
+            <Switch IsToggled="true" />
+            <CheckBox IsChecked="false" />
+            <DatePicker />
+            <TimePicker />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

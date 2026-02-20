@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="MauiXamlBenchmark.Pages.MainPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="MAUI XAML Benchmark">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="24,16" Spacing="16">
+
+            <Label
+                FontAttributes="Bold"
+                FontSize="24"
+                HorizontalOptions="Center"
+                Text="MAUI XAML Benchmark"
+                TextColor="{StaticResource Primary}" />
+
+            <Label
+                x:Name="CompilationModeLabel"
+                FontSize="14"
+                HorizontalOptions="Center"
+                Text="Mode: XamlC (Traditional)"
+                TextColor="{StaticResource Secondary}" />
+
+            <Label
+                x:Name="DotNetVersionLabel"
+                FontSize="12"
+                HorizontalOptions="Center"
+                TextColor="{StaticResource Gray500}" />
+
+            <BoxView
+                HeightRequest="1"
+                Color="{StaticResource Gray200}"
+                HorizontalOptions="Fill" />
+
+            <Label
+                FontAttributes="Bold"
+                FontSize="16"
+                Text="Benchmark Pages" />
+
+            <Button
+                x:Name="StaticXamlButton"
+                Clicked="OnStaticXamlClicked"
+                Text="1. Static XAML Page (200 elements)"
+                BackgroundColor="{StaticResource Primary}" />
+
+            <Button
+                x:Name="HeavyBindingButton"
+                Clicked="OnHeavyBindingClicked"
+                Text="2. Heavy Binding Page (50+ bindings)"
+                BackgroundColor="{StaticResource Primary}" />
+
+            <Button
+                x:Name="CollectionViewButton"
+                Clicked="OnCollectionViewClicked"
+                Text="3. CollectionView Page (100 items)"
+                BackgroundColor="{StaticResource Primary}" />
+
+            <BoxView
+                HeightRequest="1"
+                Color="{StaticResource Gray200}"
+                HorizontalOptions="Fill" />
+
+            <Button
+                x:Name="ViewResultsButton"
+                Clicked="OnViewResultsClicked"
+                Text="View Results"
+                BackgroundColor="{StaticResource Secondary}" />
+
+            <Button
+                x:Name="ClearResultsButton"
+                Clicked="OnClearResultsClicked"
+                Text="Clear Results"
+                BackgroundColor="{StaticResource Gray500}" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
